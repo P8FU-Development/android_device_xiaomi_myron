@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md)
 
+## 2026-12-26 — Kernel diagnostics fixes
+
+- Made ext4 sysfs cleanup idempotent when KernelSU unregisters it before normal unmount, preventing duplicate removal of sysfs attributes.
+- Demoted normal audio pinctrl state and absent secondary touchscreen panel messages from error to debug.
+- Diff checks passed; a build and on-device validation with these changes have not been run yet.
+
 ## 2026-12-23 — Audio engines, boot diagnostics and build fixes
 
 ### Audio and XiaomiParts
