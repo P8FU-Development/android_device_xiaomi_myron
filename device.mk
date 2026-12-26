@@ -32,8 +32,8 @@ PRODUCT_PACKAGES += libqti-perfd-client
 # Device-specific audio routing
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/odm/resourcemanager_canoe_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml \
-    $(LOCAL_PATH)/configs/audio/resourcemanager_canoe_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml \
-    $(LOCAL_PATH)/configs/audio/audio_module_config_primary.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/audio_module_config_primary.xml \
+    $(LOCAL_PATH)/configs/audio/vendor/resourcemanager_canoe_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml \
+    $(LOCAL_PATH)/configs/audio/vendor/audio_module_config_primary.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/audio_module_config_primary.xml \
     $(LOCAL_PATH)/configs/audio/odm/dax-default.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default.xml \
     $(LOCAL_PATH)/configs/audio/odm/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml
 
@@ -102,8 +102,8 @@ $(call inherit-product, vendor/xiaomi/myron/myron-vendor.mk)
 # Bose audio policy and its scenario registry
 PRODUCT_PACKAGES += libaudiopolicymanagercustom
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/audio/audio_effects_config.json:$(TARGET_COPY_OUT_ODM)/etc/audio/audio_effects_config.json \
-    $(LOCAL_PATH)/configs/audio/audio_app_registry.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/audio_app_registry.xml
+    $(LOCAL_PATH)/configs/audio/odm/audio_effects_config.json:$(TARGET_COPY_OUT_ODM)/etc/audio/audio_effects_config.json \
+    $(LOCAL_PATH)/configs/audio/odm/audio_app_registry.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/audio_app_registry.xml
 
 # MiSound and Bose speaker processing
 PRODUCT_ODM_PROPERTIES += \
