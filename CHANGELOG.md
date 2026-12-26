@@ -2,10 +2,13 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md)
 
-## 2026-12-26 — Kernel diagnostics fixes
+## 2026-12-26 — Kernel, audio and USB fixes
 
 - Made ext4 sysfs cleanup idempotent when KernelSU unregisters it before normal unmount, preventing duplicate removal of sysfs attributes.
 - Demoted normal audio pinctrl state and absent secondary touchscreen panel messages from error to debug.
+- Added an explicit camera-gesture component override to avoid the lock-screen camera resolver.
+- Mapped the invalid AGM AIDL mode to blocking and handled a Type-C partner disappearing during USB role lookup.
+- Added the TFA DSP header required for compilation and guarded WLAN TX partition setup until IPA contexts are ready.
 - Diff checks passed; a build and on-device validation with these changes have not been run yet.
 
 ## 2026-12-23 — Audio engines, boot diagnostics and build fixes
