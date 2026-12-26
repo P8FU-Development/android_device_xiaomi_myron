@@ -21,6 +21,14 @@ TARGET_SCREEN_DENSITY := 520
 # Kernel workaround
 # Entering cluster-pd2 on SM8850 causes a resume failure with SME enabled.
 BOARD_KERNEL_CMDLINE += arm64.nosme
+
+# Myron uses the PCIe Peach WLAN device through CNSS2.
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(filter-out \
+    icnss2.ko \
+    qca_cld3_kiwi_v2.ko \
+    qca_cld3_wcn7750.ko, \
+    $(BOARD_VENDOR_KERNEL_MODULES_LOAD))
+
 BOARD_VENDOR_KERNEL_MODULES_LOAD += \
     tfa98xx_dlkm.ko \
     nxp-nci.ko \
