@@ -18,7 +18,9 @@ PRODUCT_PACKAGES += \
     libjsoncpp.recovery \
     libmisight.recovery
 
+# Audio overrides (must precede vendor makefile for first-entry-wins)
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/audio/odm/mixer_paths_canoe_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml \
     $(LOCAL_PATH)/rootdir/etc/init.recovery.myron.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.myron.rc
 
 # Call miuicamera
