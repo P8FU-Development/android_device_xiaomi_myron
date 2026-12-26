@@ -9,7 +9,17 @@
 - Added an explicit camera-gesture component override to avoid the lock-screen camera resolver.
 - Mapped the invalid AGM AIDL mode to blocking and handled a Type-C partner disappearing during USB role lookup.
 - Added the TFA DSP header required for compilation and guarded WLAN TX partition setup until IPA contexts are ready.
-- Diff checks passed; a build and on-device validation with these changes have not been run yet.
+
+### Audio configuration and tree organization
+
+- Added stock call transmit noise suppression, microphone noise detection and audio zoom properties, together with video recording feature flags. Added the three-microphone LVACFS tuning files to the extraction list.
+- Added a device-owned mixer paths configuration and raised call/recording, headset and voice-assistant microphone gains.
+- Updated shared audio effect names to the framework AEC/NS names, assigned custom type UUIDs to OZO, LVACFS and MIWNS, and enabled noise suppression for voice recognition.
+- Added the OZO license blob and removed `mca_soc_limit.ko` and `sc7601.ko` from normal and recovery module load lists.
+- Updated `libwfdservice` fixups for audio common types V6 and the system `libaudiofoundation` library.
+- Grouped copied audio configurations under `configs/audio/odm` and `configs/audio/vendor` in the device and common trees, and updated the makefile paths.
+
+- `git diff --check` and makefile audio path checks passed; a ROM build and on-device validation have not been run yet.
 
 ## 2026-12-23 — Audio engines, boot diagnostics and build fixes
 
