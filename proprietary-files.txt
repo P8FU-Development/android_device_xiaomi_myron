@@ -1471,6 +1471,16 @@ odm/etc/disp0/mdss_dsi_p11u_42_0d_0a_dsc_cmd/miLut_7.txt
 odm/etc/disp0/mdss_dsi_p11u_42_0d_0a_dsc_cmd/miLut_8.txt
 odm/etc/disp0/mdss_dsi_p11u_42_0d_0a_dsc_cmd/miLut_9.txt
 odm/etc/disp0/mdss_dsi_p11u_42_0d_0a_dsc_cmd/miLutInfo.txt
+odm/etc/display/sm8850_sr_1x_y1280x720.dlc
+odm/etc/display/sm8850_sr_1x_y544x960.dlc
+odm/etc/display/sm8850_sr_1x_y720x1280.dlc
+odm/etc/display/sm8850_sr_1x_y960x544.dlc
+odm/etc/display/sm8850_sr_2x_y1280x720.dlc
+odm/etc/display/sm8850_sr_2x_y544x960.dlc
+odm/etc/display/sm8850_sr_2x_y720x1280.dlc
+odm/etc/display/sm8850_sr_2x_y960x544.dlc
+odm/etc/display/sm8850_sr_3x_y384x640.dlc
+odm/etc/display/sm8850_sr_3x_y640x384.dlc
 odm/etc/display/B_Com_Gary_Gain.csv
 odm/etc/display/G_Com_Gary_Gain.csv
 odm/etc/display/R_Com_Gary_Gain.csv
@@ -1555,6 +1565,7 @@ odm/etc/sensors/config/sns_gyro_cal_dynamic.json
 odm/etc/sensors/config/sns_healthy_use_of_mobile.json
 odm/etc/sensors/config/sns_mag_cal.json
 odm/etc/sensors/config/sns_nonui.json
+odm/etc/sensors/config/sns_oem_shkcam.json
 odm/etc/sensors/config/sns_oem_pocket.json
 odm/etc/sensors/config/sns_offbody_detect_phone.json
 odm/etc/sensors/config/sns_pedometer.json

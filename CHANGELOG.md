@@ -13,6 +13,9 @@
 ### Audio configuration and tree organization
 
 - Added stock call transmit noise suppression, microphone noise detection and audio zoom properties, together with video recording feature flags. Added the three-microphone LVACFS tuning files to the extraction list.
+- Extracted and installed all 12 stock three-microphone LVACFS calibration and control files into ODM.
+- Added the stock `sns_oem_shkcam.json` sensor configuration, which was referenced by `json.lst` but missing from the extracted blobs.
+- Added all 10 stock SM8850 GEX AI SR `.dlc` models to ODM so the display stack can find the 1x, 2x and 3x model assets.
 - Added a device-owned mixer paths configuration and raised call/recording, headset and voice-assistant microphone gains.
 - Updated shared audio effect names to the framework AEC/NS names, assigned custom type UUIDs to OZO, LVACFS and MIWNS, and enabled noise suppression for voice recognition.
 - Added the OZO license blob and removed `mca_soc_limit.ko` and `sc7601.ko` from normal and recovery module load lists.
