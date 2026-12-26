@@ -16,6 +16,11 @@
 - Extracted and installed all 12 stock three-microphone LVACFS calibration and control files into ODM.
 - Added the stock `sns_oem_shkcam.json` sensor configuration, which was referenced by `json.lst` but missing from the extracted blobs.
 - Added all 10 stock SM8850 GEX AI SR `.dlc` models to ODM so the display stack can find the 1x, 2x and 3x model assets.
+- Restored the NT72336 DualDPU capability and EMV display dimensions for Novatek D2.
+- Made the camera SHDR blob fixup safe to run again on an already patched blob.
+- Fixed rear light sensor fusion state, locking, invalid sample handling and lifecycle cleanup; sensor polling threads now start after derived sensor construction completes.
+- Updated the CN device name casing, made TouchReportRateService single-user, and declared the optional FrameMaster AIDL HAL in the compatibility matrix.
+- Completed HAL Power directory and symlink permissions, removed stale SELinux declarations, and stopped automatically enabling WLAN packet logging or calling the unavailable `conn_info` tool.
 - Added a device-owned mixer paths configuration and raised call/recording, headset and voice-assistant microphone gains.
 - Updated shared audio effect names to the framework AEC/NS names, assigned custom type UUIDs to OZO, LVACFS and MIWNS, and enabled noise suppression for voice recognition.
 - Added the OZO license blob and removed `mca_soc_limit.ko` and `sc7601.ko` from normal and recovery module load lists.
