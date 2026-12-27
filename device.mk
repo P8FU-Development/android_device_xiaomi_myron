@@ -169,3 +169,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/novatek/firmware/pq_global_00000000.bin:$(TARGET_COPY_OUT_ODM)/firmware/pq_global_00000000.bin
 
 endif
+
+# Device-specific three-channel speaker backend.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/audio/odm/backend_conf.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/backend_conf.xml
