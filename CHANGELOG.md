@@ -5,6 +5,7 @@
 ## 2026-12-28 — Face unlock startup
 
 - Restored the stock trusted VM autostart value and added the OEM VM to the ODM autostart list. MiFace enrollment requires the trusted VM; the previous vendor-only `oemvm` value omitted it.
+- Restored all four stock ODM TouchFeature configuration files used for dynamic touch rates and GameTurbo input modes.
 
 ## 2026-12-27 — Sensors, biometrics, audio and charging
 
