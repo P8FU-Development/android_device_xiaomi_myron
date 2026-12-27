@@ -33,3 +33,6 @@ ro.vendor.audio.special.video.frontfacingrecord.type=4,C,0,1,1,1
 # Display / Novatek D2
 ro.vendor.display.dualDPU.support=nt72336
 ro.vendor.display.dualDPU_EMVSize=1200,2608
+
+# Keep both secure and OEM VMs available for MiFace and vendor features.
+ro.vendor.qtvm.auto.start=trustedvm:oemvm

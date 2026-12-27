@@ -33,6 +33,6 @@ debug.sf.late.sf.duration.90=13111111
 debug.sf.late.sf.duration.120=10333333
 debug.sf.late.sf.duration.144=10347222
 
-# Start the OEM VM and allow MiFace to start once MiTEE reports readiness.
-ro.vendor.qtvm.auto.start=oemvm
+# Start the trusted VM; ODM adds the OEM VM for MiFace and vendor features.
+ro.vendor.qtvm.auto.start=trustedvm
 ro.vendor.miface.started=true
