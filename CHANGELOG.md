@@ -2,6 +2,20 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md)
 
+## 2026-12-27 — Sensors, biometrics, audio and charging
+
+- Fixed locking, callbacks, queues, wakelock accounting, file descriptors and other resource cleanup in sensors v1/v2 and HalProxy; added poll error backoff and corrected rear light sensor activity tracking.
+- Hardened fingerprint lockout state, token conversion, HAL and session lifecycle, binder death handling, callbacks and UDFPS notifications; added missing headers.
+- Guarded the vibrator effect cache and file reads and added primitive effect mappings. Enabled HTPR node access through symlinks.
+- Synchronized eSIM and IFAA service access, checked mlipay `linkToDeath`, and corrected DSPVolumeSynchronizer receiver registration.
+- Added touch binder recovery and report-rate reapplication, MiSound/Dolby compatibility, D2 HDR handling and refresh-rate restoration for the appropriate user.
+- Added bypass charging state monitoring, a cutoff below 10% battery and effective charging vote handling in thermal; added `thermalscene_app` to the SELinux compatibility mapping.
+- Disabled DPM on CN devices and added LC3 to the audio configuration and the stock three-channel audio backend before vendor inheritance.
+- Added per-app thermal scene selection and fixed manual scene application and current scene reporting. Fixed compilation of touch report-rate retry handling.
+- Added a final OTA ZIP CRC check that fails the build if the archive is corrupt.
+
+The build check did not finish; audio, biometrics, sensors and charging have not yet been validated on the device after these changes.
+
 ## 2026-12-26 — Kernel, audio and USB fixes
 
 - Made ext4 sysfs cleanup idempotent when KernelSU unregisters it before normal unmount, preventing duplicate removal of sysfs attributes.
