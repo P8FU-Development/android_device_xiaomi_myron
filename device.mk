@@ -20,6 +20,7 @@ PRODUCT_PACKAGES += \
 
 # Audio overrides (must precede vendor makefile for first-entry-wins)
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/audio/odm/backend_conf.xml:$(TARGET_COPY_OUT_ODM)/etc/backend_conf.xml \
     $(LOCAL_PATH)/configs/audio/odm/mixer_paths_canoe_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml \
     $(LOCAL_PATH)/rootdir/etc/init.recovery.myron.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.myron.rc
 
@@ -169,7 +170,3 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/novatek/firmware/pq_global_00000000.bin:$(TARGET_COPY_OUT_ODM)/firmware/pq_global_00000000.bin
 
 endif
-
-# Device-specific three-channel speaker backend.
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/audio/odm/backend_conf.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/backend_conf.xml
