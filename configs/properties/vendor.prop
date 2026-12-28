@@ -33,6 +33,6 @@ debug.sf.late.sf.duration.90=13111111
 debug.sf.late.sf.duration.120=10333333
 debug.sf.late.sf.duration.144=10347222
 
-# Start the trusted VM; ODM adds the OEM VM for MiFace and vendor features.
-ro.vendor.qtvm.auto.start=trustedvm
+# Start both VMs; the trusted VM backs Mitee and the OEM VM is used by MiFace.
+ro.vendor.qtvm.auto.start=trustedvm:oemvm
 ro.vendor.miface.started=true
