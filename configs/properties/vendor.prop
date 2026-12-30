@@ -1,6 +1,10 @@
 # Use the framework long-press path for screen-off fingerprint authentication.
 ro.vendor.sensors.xiaomi.udfps=true
 
+# QCRIL already delivers OEM indications through IQtiOemHook. Disable the
+# second copy on the legacy RIL path, which rejects RIL_UNSOL_OEM_HOOK_RAW (1028).
+persist.vendor.radio.oem_ind_to_both=0
+
 # Graphics
 debug.sf.early.app.duration.60=16666666
 debug.sf.early.app.duration.144=10333333
