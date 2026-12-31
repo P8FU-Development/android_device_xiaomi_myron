@@ -39,4 +39,3 @@ debug.sf.late.sf.duration.144=10347222
 
 # Start both VMs; the trusted VM backs Mitee and the OEM VM is used by MiFace.
 ro.vendor.qtvm.auto.start=trustedvm:oemvm
-ro.vendor.miface.started=true
