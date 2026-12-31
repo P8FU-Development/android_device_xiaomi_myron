@@ -56,7 +56,8 @@ PRODUCT_COPY_FILES += \
 # MiFace provides the AIDL face HAL. Declare the framework feature separately
 # because TARGET_PROVIDES_FACE_UNLOCK_HAL skips the generic FaceUnlock package.
 PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/android.hardware.biometrics.face.xml
+    frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/android.hardware.biometrics.face.xml \
+    $(LOCAL_PATH)/configs/avf/early_vms_trusted_vm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/avf/early_vms_trusted_vm.xml
 
 # eUICC
 PRODUCT_COPY_FILES += \
