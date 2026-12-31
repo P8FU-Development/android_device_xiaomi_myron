@@ -33,7 +33,7 @@ namespace qsh_wrapper {
 namespace {
 constexpr auto kLibName = "sensors.qsh.so";
 constexpr auto kRearLightType = "xiaomi.sensor.back_lux";
-constexpr auto kTorchProp = "vendor.sensors.torch";
+constexpr auto kTorchProp = "system_ext.sensors.torch";
 constexpr int64_t kTorchHoldoffNs = 1800LL * 1000000;
 
 int64_t NowNs() {
