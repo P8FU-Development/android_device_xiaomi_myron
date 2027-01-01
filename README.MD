@@ -1,6 +1,6 @@
 #  Device Tree for Redmi K90 Pro Max / Poco F8 Ultra (myron)
 
-[Changelog (English)](CHANGELOG.md) · [Чейнджлог (Русский)](CHANGELOG.ru.md)
+[Changelog (English)](https://github.com/P8FU-Development/myron_ota/blob/main/CHANGELOG.md) · [Чейнджлог (Русский)](https://github.com/P8FU-Development/myron_ota/blob/main/CHANGELOG.ru.md)
 
 ## Spec Sheet
 
