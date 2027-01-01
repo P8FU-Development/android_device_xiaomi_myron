@@ -1,0 +1,1 @@
+genfscon sysfs /devices/platform/soc/9800000.qcom,mdss_mdp/drm/card0/card0-sde-crtc-0/systemui_measured_fps u:object_r:vendor_sysfs_systemui_fps:s0

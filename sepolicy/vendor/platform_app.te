@@ -1,0 +1,2 @@
+# SystemUI runs in platform_app. Only expose the primary CRTC counter.
+allow platform_app vendor_sysfs_systemui_fps:file { getattr open read };

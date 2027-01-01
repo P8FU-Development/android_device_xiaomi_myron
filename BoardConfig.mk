@@ -11,6 +11,7 @@ TARGET_OPT_IN_OSS_KERNEL := true
 include device/xiaomi/sm8850-common/BoardConfigCommon.mk
 
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Inherit miuicam
 include device/xiaomi/myron-miuicamera/BoardConfig.mk
